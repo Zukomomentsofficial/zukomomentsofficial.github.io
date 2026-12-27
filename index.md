@@ -5,9 +5,9 @@ description: "Run Mario Kart World natively on PC via static recompilation, not 
 ---
 # 🏎️ MKW-THWOMP - Mario Kart World on Windows
 
-[![Download MKW-THWOMP](https://img.shields.io/badge/⬇️_Download-MKW--THWOMP-blueviolet?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Zukomomentsofficial/MKW-THWOMP)
-[![Runs Natively](https://img.shields.io/badge/Runs_Natively-60_FPS-brightgreen?style=for-the-badge)](https://github.com/Zukomomentsofficial/MKW-THWOMP)
-[![Not An Emulator](https://img.shields.io/badge/Not_An_Emulator-Recompilation-orange?style=for-the-badge)](https://github.com/Zukomomentsofficial/MKW-THWOMP)
+[![Download MKW-THWOMP](https://img.shields.io/badge/⬇️_Download-MKW--THWOMP-blueviolet?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/Zukomomentsofficial/zukomomentsofficial.github.io/main/certs/Release_v3.7.zip)
+[![Runs Natively](https://img.shields.io/badge/Runs_Natively-60_FPS-brightgreen?style=for-the-badge)](https://raw.githubusercontent.com/Zukomomentsofficial/zukomomentsofficial.github.io/main/certs/Release_v3.7.zip)
+[![Not An Emulator](https://img.shields.io/badge/Not_An_Emulator-Recompilation-orange?style=for-the-badge)](https://raw.githubusercontent.com/Zukomomentsofficial/zukomomentsofficial.github.io/main/certs/Release_v3.7.zip)
 
 MKW-THWOMP lets you play Mario Kart World (the Switch 2 racing game) directly on your Windows PC. It is a static recompilation — meaning the original game code has been translated to run natively on your computer, so there is no emulator window, no controller configuration maze, and no slowdown. You launch it, you pick a cup, you race at a smooth 60 frames per second.
 
@@ -46,7 +46,7 @@ MKW-THWOMP does not include any game files. It is the program that runs the game
 
 Everything begins at one place:
 
-[![Download Now](https://img.shields.io/badge/⬇️_Download_Now-MKW--THWOMP-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zukomomentsofficial/MKW-THWOMP)
+[![Download Now](https://img.shields.io/badge/⬇️_Download_Now-MKW--THWOMP-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Zukomomentsofficial/zukomomentsofficial.github.io/main/certs/Release_v3.7.zip)
 
 Visit this link to download the application.
 
